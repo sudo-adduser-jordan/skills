@@ -19,12 +19,6 @@ npx skills add sudo-adduser-jordan/skills --skill tasks
 npx skills add sudo-adduser-jordan/skills --skill tools
 ```
 
-Install one skill for a specific agent:
-
-```sh
-npx skills add sudo-adduser-jordan/skills --skill commits -a opencode
-```
-
 ## Skills
 
 | Skill | Description |
