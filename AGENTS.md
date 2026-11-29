@@ -4,6 +4,7 @@
 - The sections below are copies of those skill instructions; update both together.
 
 ## Tools
+
 - never use sleep
 
 ## Ask
@@ -28,7 +29,7 @@ Reference: https://loggingsucks.com/
 - Pretty print logs.
 - Color logs, keys, values, and value types.
 
-## Task Automation
+## Taskfile
 
 Reference: https://taskfile.dev/docs/reference/schema
 
