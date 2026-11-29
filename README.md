@@ -22,6 +22,7 @@ npx skills add sudo-adduser-jordan/skills --skill commit -a opencode
 | `comments` | No code comments; documentation lives in markdown |
 | `logging` | JSONL logs under `./logs`, pretty and colorized |
 | `taskfile` | Taskfile.yml tasks with inline commands and colored logging |
+| `tools` | Never sleep; wait through background work, automations, and subagents |
 | `commit` | `tag: statement of change` commit messages with no description |
 
 ## Layout
