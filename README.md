@@ -8,7 +8,18 @@ Agent skills for OpenCode and any other agent that reads `skills/<name>/SKILL.md
 npx skills add sudo-adduser-jordan/skills
 ```
 
-Install one skill for one agent:
+Install each skill separately:
+
+```sh
+npx skills add sudo-adduser-jordan/skills --skill ask
+npx skills add sudo-adduser-jordan/skills --skill comments
+npx skills add sudo-adduser-jordan/skills --skill commits
+npx skills add sudo-adduser-jordan/skills --skill logs
+npx skills add sudo-adduser-jordan/skills --skill tasks
+npx skills add sudo-adduser-jordan/skills --skill tools
+```
+
+Install one skill for a specific agent:
 
 ```sh
 npx skills add sudo-adduser-jordan/skills --skill commits -a opencode
