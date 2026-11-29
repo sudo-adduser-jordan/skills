@@ -3,12 +3,6 @@
 - Always use the ask feature when presenting options, choices, or decisions to the user.
 - Never present options as plain text, markdown lists, or chat output when the ask tool is available.
 
-## Branch
-
-- always commit to current branch
-- never create a new branch unless asked
-- do not push
-
 ## Comments
 
 - No comments in source code.
@@ -31,6 +25,9 @@ style:
 version:
 ```
 - if a tag does not exist in the above list, suggest one
+- always commit to current branch
+- never create a new branch unless asked
+- do not push
 
 ## Logs
 

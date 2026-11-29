@@ -25,6 +25,9 @@ version:
 - If a tag does not exist in the list above, suggest one and wait for approval before
   using it.
 - The message is the tag, a colon, and the statement of change — nothing else.
+- Always commit to the current branch.
+- Never create a new branch unless asked.
+- Do not push.
 
 ## Examples
 
