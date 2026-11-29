@@ -52,6 +52,7 @@ Reference: https://taskfile.dev/docs/reference/schema
 - Do not use external scripts.
 - Use default command set:
   - `install`
+  - `build`
   - `update`
   - `remove`
   - `setup`

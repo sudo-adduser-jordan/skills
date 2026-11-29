@@ -1,6 +1,6 @@
 ---
 name: tasks
-description: Writes Taskfile.yml automation with commands inlined in each task, the standard install/update/remove/setup/migrate/start/stop/dev set, and colored logging on every command. Use when creating or editing task automation.
+description: Writes Taskfile.yml automation with commands inlined in each task, the standard install/build/update/remove/setup/migrate/start/stop/dev set, and colored logging on every command. Use when creating or editing task automation.
 ---
 
 # Tasks Skill
@@ -13,6 +13,7 @@ Reference: https://taskfile.dev/docs/reference/schema
 - Use the default command set:
 
   - `install`
+  - `build`
   - `update`
   - `remove`
   - `setup`
