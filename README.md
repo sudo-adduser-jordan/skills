@@ -1,6 +1,6 @@
 # skills
 
-Agent skills for OpenCode and any other agent that reads `skills/<name>/SKILL.md`.
+Agent skills in format `skills/<name>/SKILL.md`.
 
 ## Install
 
@@ -30,14 +30,3 @@ npx skills add sudo-adduser-jordan/skills --skill tools
 | `tools` | Never sleep; wait through background work, automations, and subagents |
 | `commits` | `tag: statement of change` commit messages with no description |
 
-## Layout
-
-```
-skills/
-  <name>/
-    SKILL.md
-```
-
-Each `SKILL.md` carries `name` and `description` frontmatter plus an `## Instructions`
-section. The same instructions are mirrored as sections in `AGENTS.md` so plain
-instruction-following agents get them too; edit both when a rule changes.
