@@ -18,7 +18,7 @@
 - Do not create comments in the codebase.
 - Documentation lives in the project's markdown files.
 
-## Logging
+## Logs
 
 Reference: https://loggingsucks.com/
 
@@ -29,7 +29,7 @@ Reference: https://loggingsucks.com/
 - Pretty print logs.
 - Color logs, keys, values, and value types.
 
-## Taskfile
+## Tasks
 
 Reference: https://taskfile.dev/docs/reference/schema
 

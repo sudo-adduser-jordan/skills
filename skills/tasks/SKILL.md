@@ -1,9 +1,9 @@
 ---
-name: taskfile
+name: tasks
 description: Writes Taskfile.yml automation with commands inlined in each task, the standard install/update/remove/setup/migrate/start/stop/dev set, and colored logging on every command. Use when creating or editing task automation.
 ---
 
-# Taskfile Skill
+# Tasks Skill
 
 ## Instructions
 

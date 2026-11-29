@@ -1,9 +1,9 @@
 ---
-name: logging
+name: logs
 description: Sets structured logging defaults — JSONL files under ./logs, pretty-printed output, and color-coded keys, values, and value types. Use when adding or refactoring logging.
 ---
 
-# Logging Skill
+# Logs Skill
 
 ## Instructions
 

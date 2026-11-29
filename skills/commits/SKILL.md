@@ -1,9 +1,9 @@
 ---
-name: commit
+name: commits
 description: Enforces tag-prefixed commit messages in the form `tag: statement of change` with no description, using add/update/remove/move/feature/fix/style/version and proposing a new tag when none fit. Use whenever writing a git commit message.
 ---
 
-# Commit Skill
+# Commits Skill
 
 ## Instructions
 
