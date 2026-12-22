@@ -7,6 +7,7 @@ description: "Enforces tag-prefixed commit messages in the form `tag: statement 
 
 ## Instructions
 
+- Do not co author.
 - Never write descriptions.
 - Use the user defined commit message format: `tag: statement of change`
 - Use one of the default tags:
